@@ -1,0 +1,23 @@
+{
+  "name": "plainsight",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Chrome extension that finds contrast, tap-target, labelling and launch problems on the page you are looking at.",
+  "license": "MIT",
+  "author": "Abhigyan Chaturvedi",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "vitest run",
+    "lint": "oxlint --deny-warnings src extension site",
+    "check": "npm run lint && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "happy-dom": "^21.0.4",
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

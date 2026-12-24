@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plainsight: see what is wrong with a web page</title>
+    <meta name="description" content="A Chrome extension that finds contrast, tap-target, labelling and launch problems on the page you are looking at. Try it on a broken page." />
+    <meta property="og:title" content="Plainsight" />
+    <meta property="og:description" content="See what is wrong with a web page, element by element." />
+    <meta property="og:image" content="https://abhigyanchaturvedi02.github.io/plainsight/preview.png" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="panel.css" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>The page looks finished. Plainsight shows what isn’t.</h1>
+      <p>A Chrome extension for the last hour before a site goes live. The page below was made to look fine and be broken. Pick any problem in the list and the page scrolls to it.</p>
+      <p><a class="get" href="plainsight.zip" download>Download the extension</a> <a href="#install">How to install it</a></p>
+    </header>
+    <main class="bench">
+      <div class="frame"><iframe id="page" title="Example page with deliberate problems" src="broken.html"></iframe></div>
+      <aside id="panel" class="panel" aria-label="Problems found"></aside>
+    </main>
+    <section class="info" id="install">
+      <div><h2>Install it</h2><ol><li>Download the zip and unpack it.</li><li>Open chrome://extensions and turn on Developer mode.</li><li>Choose Load unpacked and pick the folder.</li><li>Open any site and click the Plainsight button, or press Alt+Shift+P.</li></ol></div>
+      <div><h2>What it can see</h2><p>Only the tab you click it on, and only until you leave that site. It asks for no access to your other tabs or history. Pages are checked inside your browser and nothing is sent anywhere.</p></div>
+    </section>
+    <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. <a href="https://github.com/abhigyanchaturvedi02/plainsight">Source</a></footer>
+    <script src="site.js"></script>
+  </body>
+</html>

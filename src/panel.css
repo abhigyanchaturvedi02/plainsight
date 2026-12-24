@@ -1,0 +1,13 @@
+:root { --p-bg: #ffffff; --p-ink: #221a22; --p-soft: #665966; --p-line: #e2d9e0; --p-main: #b3005a; --p-wash: #fbeef5; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --p-bg: #211a22; --p-ink: #f7eff5; --p-soft: #bfb0bc; --p-line: #43363f; --p-main: #ff7fb8; --p-wash: #3a2331; color-scheme: dark; } }
+[data-theme="dark"] { --p-bg: #211a22; --p-ink: #f7eff5; --p-soft: #bfb0bc; --p-line: #43363f; --p-main: #ff7fb8; --p-wash: #3a2331; color-scheme: dark; }
+.panel, .panel * { box-sizing: border-box; min-width: 0; }
+.panel { background: var(--p-bg); color: var(--p-ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.panel h1, .panel h2, .panel p, .panel ul { margin: 0; padding: 0; } .panel ul { list-style: none; }
+.panel header { padding: 18px 18px 14px; } .panel h1 { font-size: 27px; line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; } .panel header p { color: var(--p-soft); margin: 8px 0 14px; }
+.panel .row { display: flex; gap: 8px; } .panel .row button { font: inherit; font-weight: 600; color: inherit; background: none; border: 1px solid var(--p-line); border-radius: 7px; min-height: 38px; padding: 5px 13px; cursor: pointer; } .panel .row button:hover { border-color: var(--p-ink); }
+.panel :focus-visible { outline: 2px solid var(--p-main); outline-offset: 2px; } .panel .live:not(:empty) { padding: 0 18px 14px; font-weight: 600; }
+.panel section { padding: 6px 0 12px; border-top: 1px solid var(--p-line); } .panel h2 { font-size: 14px; font-weight: 600; color: var(--p-soft); padding: 9px 18px 5px; display: flex; justify-content: space-between; }
+.panel li > button { display: block; width: 100%; font: inherit; color: inherit; text-align: left; background: none; border: 0; border-left: 4px solid transparent; padding: 8px 18px 8px 14px; cursor: pointer; overflow-wrap: anywhere; } .panel li > button strong { font-weight: 600; } .panel li > button.check strong { font-weight: 450; }
+.panel li > button:hover { background: var(--p-wash); } .panel li > button[aria-expanded="true"] { border-left-color: var(--p-main); background: var(--p-wash); }
+.panel .more { padding: 2px 18px 14px; border-left: 4px solid var(--p-main); padding-left: 14px; background: var(--p-wash); } .panel .more p { margin-bottom: 7px; } .panel .do { font-weight: 600; } .panel code { font: 13px/1.4 ui-monospace, Menlo, Consolas, monospace; color: var(--p-soft); overflow-wrap: anywhere; }
