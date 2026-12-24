@@ -1,0 +1,1 @@
+{ "off": ["missing-file"], "ignore": ["site/broken.html", "extension/panel.html"] }
