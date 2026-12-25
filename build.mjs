@@ -13,7 +13,8 @@ await build({ ...common, target: "es2022", entryPoints: { site: "site/site.ts", 
 
 for (const f of ["manifest.json", "panel.html"]) await cp(`extension/${f}`, `dist/extension/${f}`);
 for (const s of [16, 48, 128]) await cp(`extension/icons/icon-${s}.png`, `dist/extension/icon-${s}.png`);
-for (const f of ["index.html", "site.css", "broken.html", "cup.svg", "loaf.svg", "leaf.svg", "icon.svg", "preview.png"]) await cp(`site/${f}`, `dist/site/${f}`);
+for (const f of ["index.html", "site.css", "broken.html", "cup.svg", "loaf.svg", "leaf.svg", "icon.svg", "preview.png", "adsense.js"]) await cp(`site/${f}`, `dist/site/${f}`);
+await cp("site/privacy", "dist/site/privacy", { recursive: true });
 for (const d of ["extension", "site"]) await cp("src/panel.css", `dist/${d}/panel.css`);
 execFileSync("zip", ["-qr", resolve("dist/site/plainsight.zip"), "."], { cwd: "dist/extension" });
 console.log("Built dist/extension (load this in Chrome) and dist/site.");
